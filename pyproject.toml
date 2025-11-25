@@ -21,6 +21,7 @@ dependencies = [
 
 [project.scripts]
 garak-server = "src.main:main"
+garak-scan = "src.scan:main"
 
 [tool.setuptools]
 packages = ["src"]
